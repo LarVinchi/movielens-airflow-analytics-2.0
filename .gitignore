@@ -5,3 +5,4 @@ airflow/logs/
 data/raw/
 data/reports/
 *.zip
+*.egg-info/
