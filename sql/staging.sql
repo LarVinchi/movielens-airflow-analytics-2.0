@@ -8,5 +8,5 @@ CREATE TABLE IF NOT EXISTS staging.ratings (
     user_id INTEGER,
     movie_id INTEGER,
     rating FLOAT,
-    rating_timestamp BIGINT
+    rating_timestamp TIMESTAMP
 );
