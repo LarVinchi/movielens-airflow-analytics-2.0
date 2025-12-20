@@ -1,12 +1,16 @@
-CREATE TABLE IF NOT EXISTS staging.movies (
+CREATE SCHEMA IF NOT EXISTS staging;
+
+DROP TABLE IF EXISTS staging.movies;
+CREATE TABLE staging.movies (
     movie_id INTEGER,
     title TEXT,
     genres TEXT
 );
 
-CREATE TABLE IF NOT EXISTS staging.ratings (
+DROP TABLE IF EXISTS staging.ratings;
+CREATE TABLE staging.ratings (
     user_id INTEGER,
     movie_id INTEGER,
-    rating FLOAT,
+    rating NUMERIC(2,1),
     rating_timestamp TIMESTAMP
 );

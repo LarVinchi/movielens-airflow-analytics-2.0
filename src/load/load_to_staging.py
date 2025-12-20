@@ -1,6 +1,7 @@
 import pandas as pd
 from src.utils.db import get_engine
 from src.utils.logging import get_logger
+from src.utils.sql_runner import run_sql_file
 import os
 
 logger = get_logger(__name__)
@@ -67,6 +68,8 @@ def load_ratings_with_copy():
         os.remove(temp_file)
 
 def main():
+    run_sql_file("sql/staging.sql")
+
     load_table(
         f"{DATA_PATH}/movies.csv",
         "movies"
