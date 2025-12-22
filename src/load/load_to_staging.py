@@ -32,7 +32,7 @@ def load_ratings_with_copy():
 
     ratings = pd.read_csv(f"{DATA_PATH}/ratings.csv")
 
-    ratings["rating_time"] = pd.to_datetime(
+    ratings["rating_timestamp"] = pd.to_datetime(
         ratings["timestamp"], unit="s"
     )
     ratings = ratings.drop(columns=["timestamp"])
